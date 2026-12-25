@@ -1,16 +1,16 @@
-<p align="center">
-  <img src="./assets/banner.svg" alt="DURONTOPAYBD — Avengers Edition Banner" width="100%" />
-</p>
-
 <div align="center">
 
-# DurontoPayBD
+<img src="./assets/banner.svg" alt="DURONTOPAYBD — IRON MAN • MARK LXXXV" width="100%" />
 
-**Automated Multi-Channel Payment Gateway & Merchant Hub for Bangladesh**
+<br/><br/>
 
-[![Live Site](https://img.shields.io/badge/Live-durontopaybd.cyou-22FF55?style=flat-square&labelColor=050C07)](https://durontopaybd.cyou)
-[![Gateway](https://img.shields.io/badge/Checkout-pay.durontopaybd.cyou-16A34A?style=flat-square&labelColor=050C07)](https://pay.durontopaybd.cyou)
-[![Stack](https://img.shields.io/badge/Stack-PHP_8.2%2B_%7C_CodeIgniter_4_%7C_MySQL-0A1A10?style=flat-square&labelColor=050C07&color=22C55E)](#tech-stack)
+<img src="https://img.shields.io/badge/Edition-IRON_MAN_%E2%80%A2_MARK_LXXXV-EF4444?style=flat-square&labelColor=050608" alt="Edition" />
+<a href="https://durontopaybd.cyou"><img src="https://img.shields.io/badge/Live-durontopaybd.cyou-16A34A?style=flat-square&labelColor=050608" alt="Live" /></a>
+<img src="https://img.shields.io/badge/Visibility-PUBLIC-22C55E?style=flat-square&labelColor=050608" alt="Public" />
+
+<br/><br/>
+
+<img src="./assets/icon-bar.svg" alt="DURONTOPAYBD Core Capabilities" width="100%" />
 
 </div>
 
@@ -18,32 +18,30 @@
 
 ## Overview
 
-**DurontoPayBD** is a dual-application **payment automation gateway and merchant hub** engineered for businesses in Bangladesh. It separates the **Merchant Dashboard** (`durontopaybd.cyou`) from the **Checkout Engine** (`pay.durontopaybd.cyou`) for clean architecture, speed, and security.
-
-## Supported Payment Channels
-
-- **Mobile Banking (MFS):** `bKash`, `Nagad`, `Rocket`, `Upay`, `Pathao Pay`, `GPay`, `MuktoPay`, `CellFin`, `mCash`, `Tap`, `OK Wallet`, `iPay`, `MyCash`, `SureCash`
-- **QR Payments:** **Bangla QR** (bKash Merchant QR & bank QR support)
-- **Bank Transfers:** Multiple Bangladeshi banks with guided transfer flows
-- **International / Crypto:** Binance Pay & global card/wallet channels
+**DurontoPayBD** is a dual-application payment automation gateway engineered for Bangladesh. It separates the **Merchant Dashboard** (`durontopaybd.cyou`) from the **Checkout Engine** (`pay.durontopaybd.cyou`) for clean security, speed, and scalability.
 
 ## Key Features
 
-- **Dual-Application Architecture:** Independent Merchant Hub + Checkout Engine.
-- **Automated Verification:** Supports instant SMS sync & TrxID verification flows.
-- **Merchant Tools:** Wallet & Add Funds, Payment Links, Invoices, Brands & API Keys, Custom Domains, Referrals, Webhooks/IPN & Developer Docs.
-- **Bilingual Checkout:** Clean **EN / বাংলা** payment instructions with step-by-step visual guides.
-- **Platform Integrations:** Ready for **WordPress (WooCommerce)**, **WHMCS**, and custom REST API websites.
-- **Security Hardening:** Hardened `.htaccess`, strict checkout `noindex` protection, CSRF safeguards, and security headers.
+- **14+ Mobile Banking Channels:** `bKash`, `Nagad`, `Rocket`, `Upay`, `Pathao Pay`, `GPay`, `MuktoPay`, `CellFin`, `mCash`, `Tap`, `OK Wallet`, `iPay`, `MyCash`, `SureCash`
+- **Bangla QR & Bank Transfers:** Guided QR and local bank transfer flows with visual step-by-step banners
+- **Automated Verification:** Instant SMS sync & TrxID verification flows
+- **Merchant Suite:** Wallet & Add Funds (৳1 min), Payment Links, Invoices, Brands, API Keys, Custom Domains, Referrals & Webhooks
+- **Bilingual Checkout:** Instant EN / বাংলা language switch with hardened `.htaccess` & `noindex` checkout protection
 
 ## Tech Stack
 
-`PHP 8.2+` · `CodeIgniter 4 (HMVC)` · `MySQL` · `JavaScript` · `REST API` · `Webhooks / IPN`
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="38" height="38" alt="php" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/codeigniter/codeigniter-plain.svg" width="38" height="38" alt="codeigniter" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="38" height="38" alt="mysql" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="38" height="38" alt="javascript" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cloudflare/cloudflare-original.svg" width="38" height="38" alt="cloudflare" />
+</p>
 
 ## Live Links
 
-- **Main Site & Merchant Hub:** https://durontopaybd.cyou
-- **Checkout Engine:** https://pay.durontopaybd.cyou
+- **Primary:** https://durontopaybd.cyou
+- **Secondary:** https://pay.durontopaybd.cyou
 
 ## Author
 
